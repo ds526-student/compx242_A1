@@ -65,7 +65,7 @@
 
                 <ImageButton
                     android:contentDescription="@string/facilities_image_description"
-                    android:id="@+id/imageView_facilities"
+                    android:id="@+id/imageButton_facilities"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
@@ -93,7 +93,7 @@
 
                 <ImageButton
                     android:contentDescription="@string/facilities_image_description"
-                    android:id="@+id/imageView_events"
+                    android:id="@+id/imageButton_events"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
@@ -120,7 +120,7 @@
                 app:layout_rowWeight="1">
 
                 <ImageButton
-                    android:id="@+id/imageView_clubs"
+                    android:id="@+id/imageButton_clubs"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
@@ -149,7 +149,7 @@
 
                 <ImageButton
                     android:contentDescription="@string/facilities_image_description"
-                    android:id="@+id/imageView_support"
+                    android:id="@+id/imageButton_support"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
