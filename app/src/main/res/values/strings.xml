@@ -4,12 +4,15 @@
     <string name="header_image_description">Banner image of the library at the University of Waikato</string>
     <string name="header_text">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
 
-    <string name="facilities_image_description">Image depicting a Roman courthouse"</string>
+    <string name="facilities_image_description">A Roman courthouse depicting facilities"</string>
     <string name="facilities_text">Facilities</string>
 
+    <string name="events_image_description">A calendar for events</string>
     <string name="events_text">Events</string>
 
+    <string name="clubs_image_description">Three people have a social gathering depicting a club</string>
     <string name="clubs_text">Clubs</string>
 
+    <string name="support_image_description">A person wearing a headset with a microphone for support</string>
     <string name="support_text">Support</string>
 </resources>
