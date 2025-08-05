@@ -119,6 +119,7 @@
                 app:layout_columnWeight="1"
                 app:layout_rowWeight="1">
 
+                <!--hi-->
                 <ImageButton
                     android:id="@+id/imageButton_clubs"
                     android:layout_width="match_parent"
