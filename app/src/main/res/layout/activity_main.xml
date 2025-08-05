@@ -46,6 +46,7 @@
             android:id="@+id/gridMenu"
             android:layout_width="0dp"
             android:layout_height="0dp"
+            android:background="@color/background_green"
             app:columnCount="2"
             app:rowCount="2"
             app:layout_constraintTop_toBottomOf="@id/headerImage"
@@ -62,13 +63,13 @@
                 app:layout_columnWeight="1"
                 app:layout_rowWeight="1">
 
-                <ImageView
+                <ImageButton
                     android:contentDescription="@string/facilities_image_description"
                     android:id="@+id/imageView_facilities"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
-                    android:background="#d4d8d3"
+                    android:background="@drawable/button_background_selector"
                     app:srcCompat="@drawable/img_btn_facilities" />
 
                 <TextView
@@ -78,7 +79,7 @@
                     android:layout_weight="6"
                     android:textAlignment="center"
                     android:text="@string/facilities_text"
-                    android:textColor="@color/black"/>
+                    android:textColor="@color/white"/>
             </LinearLayout>
 
             <LinearLayout
@@ -90,13 +91,13 @@
                 app:layout_columnWeight="1"
                 app:layout_rowWeight="1">
 
-                <ImageView
+                <ImageButton
                     android:contentDescription="@string/facilities_image_description"
                     android:id="@+id/imageView_events"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
-                    android:background="#d4d8d3"
+                    android:background="@drawable/button_background_selector"
                     app:srcCompat="@drawable/img_btn_events" />
 
                 <TextView
@@ -106,7 +107,7 @@
                     android:layout_weight="6"
                     android:textAlignment="center"
                     android:text="@string/facilities_text"
-                    android:textColor="@color/black"/>
+                    android:textColor="@color/white"/>
             </LinearLayout>
 
             <LinearLayout
@@ -118,12 +119,12 @@
                 app:layout_columnWeight="1"
                 app:layout_rowWeight="1">
 
-                <ImageView
+                <ImageButton
                     android:id="@+id/imageView_clubs"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
-                    android:background="#d4d8d3"
+                    android:background="@drawable/button_background_selector"
                     android:contentDescription="@string/facilities_image_description"
                     app:srcCompat="@drawable/img_btn_clubs" />
 
@@ -134,7 +135,7 @@
                     android:layout_weight="6"
                     android:textAlignment="center"
                     android:text="@string/facilities_text"
-                    android:textColor="@color/black"/>
+                    android:textColor="@color/white"/>
             </LinearLayout>
 
             <LinearLayout
@@ -146,13 +147,13 @@
                 app:layout_columnWeight="1"
                 app:layout_rowWeight="1">
 
-                <ImageView
+                <ImageButton
                     android:contentDescription="@string/facilities_image_description"
                     android:id="@+id/imageView_support"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:layout_weight="1"
-                    android:background="#d4d8d3"
+                    android:background="@drawable/button_background_selector"
                     app:srcCompat="@drawable/img_btn_support" />
 
                 <TextView
@@ -162,24 +163,8 @@
                     android:layout_weight="6"
                     android:textAlignment="center"
                     android:text="@string/facilities_text"
-                    android:textColor="@color/black"/>
+                    android:textColor="@color/white"/>
             </LinearLayout>
-
-<!--            <TextView-->
-<!--                android:id="@+id/textview_support"-->
-<!--                android:layout_width="0dp"-->
-<!--                android:layout_height="0dp"-->
-<!--                android:layout_margin="8dp"-->
-<!--                android:padding="16dp"-->
-<!--                android:gravity="center"-->
-<!--                android:text="@string/support_text"-->
-<!--                android:textColor="@color/black"-->
-<!--                android:drawablePadding="8dp"-->
-<!--                android:background="#d4d8d3"-->
-<!--                app:drawableTopCompat="@drawable/img_btn_support"-->
-<!--                app:layout_columnWeight="1"-->
-<!--                app:layout_rowWeight="1" />-->
-
 
         </androidx.gridlayout.widget.GridLayout>
 
