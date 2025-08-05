@@ -42,6 +42,147 @@
             app:layout_constraintStart_toStartOf="@id/headerImage"
             app:layout_constraintTop_toTopOf="@id/headerImage" />
 
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/gridMenu"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:columnCount="2"
+            app:rowCount="2"
+            app:layout_constraintTop_toBottomOf="@id/headerImage"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                app:layout_columnWeight="1"
+                app:layout_rowWeight="1">
+
+                <ImageView
+                    android:contentDescription="@string/facilities_image_description"
+                    android:id="@+id/imageView_facilities"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#d4d8d3"
+                    app:srcCompat="@drawable/img_btn_facilities" />
+
+                <TextView
+                    android:id="@+id/textView_facilities"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="6"
+                    android:textAlignment="center"
+                    android:text="@string/facilities_text"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                app:layout_columnWeight="1"
+                app:layout_rowWeight="1">
+
+                <ImageView
+                    android:contentDescription="@string/facilities_image_description"
+                    android:id="@+id/imageView_events"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#d4d8d3"
+                    app:srcCompat="@drawable/img_btn_events" />
+
+                <TextView
+                    android:id="@+id/textView_events"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="6"
+                    android:textAlignment="center"
+                    android:text="@string/facilities_text"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                app:layout_columnWeight="1"
+                app:layout_rowWeight="1">
+
+                <ImageView
+                    android:id="@+id/imageView_clubs"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#d4d8d3"
+                    android:contentDescription="@string/facilities_image_description"
+                    app:srcCompat="@drawable/img_btn_clubs" />
+
+                <TextView
+                    android:id="@+id/textView_clubs"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="6"
+                    android:textAlignment="center"
+                    android:text="@string/facilities_text"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_margin="8dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                app:layout_columnWeight="1"
+                app:layout_rowWeight="1">
+
+                <ImageView
+                    android:contentDescription="@string/facilities_image_description"
+                    android:id="@+id/imageView_support"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="#d4d8d3"
+                    app:srcCompat="@drawable/img_btn_support" />
+
+                <TextView
+                    android:id="@+id/textView_support"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="6"
+                    android:textAlignment="center"
+                    android:text="@string/facilities_text"
+                    android:textColor="@color/black"/>
+            </LinearLayout>
+
+<!--            <TextView-->
+<!--                android:id="@+id/textview_support"-->
+<!--                android:layout_width="0dp"-->
+<!--                android:layout_height="0dp"-->
+<!--                android:layout_margin="8dp"-->
+<!--                android:padding="16dp"-->
+<!--                android:gravity="center"-->
+<!--                android:text="@string/support_text"-->
+<!--                android:textColor="@color/black"-->
+<!--                android:drawablePadding="8dp"-->
+<!--                android:background="#d4d8d3"-->
+<!--                app:drawableTopCompat="@drawable/img_btn_support"-->
+<!--                app:layout_columnWeight="1"-->
+<!--                app:layout_rowWeight="1" />-->
+
+
+        </androidx.gridlayout.widget.GridLayout>
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

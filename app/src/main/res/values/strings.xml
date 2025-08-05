@@ -1,5 +1,15 @@
 <resources>
     <string name="app_name">AssignmentOne</string>
+
     <string name="header_image_description">Banner image of the library at the University of Waikato</string>
     <string name="header_text">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
+
+    <string name="facilities_image_description">Image depicting a Roman courthouse"</string>
+    <string name="facilities_text">Facilities</string>
+
+    <string name="events_text">Events</string>
+
+    <string name="clubs_text">Clubs</string>
+
+    <string name="support_text">Support</string>
 </resources>
