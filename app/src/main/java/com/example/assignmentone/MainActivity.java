@@ -38,7 +38,6 @@ public class MainActivity extends AppCompatActivity {
         btnFacilities.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this, "Facilities clicked", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "facilities");
                 startActivity(intent);
@@ -48,7 +47,6 @@ public class MainActivity extends AppCompatActivity {
         btnEvents.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this, "Events clicked", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "events");
                 startActivity(intent);
@@ -58,7 +56,6 @@ public class MainActivity extends AppCompatActivity {
         btnClubs.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this, "Clubs clicked", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "clubs");
                 startActivity(intent);
@@ -68,7 +65,6 @@ public class MainActivity extends AppCompatActivity {
         btnSupport.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this, "Support clicked", Toast.LENGTH_SHORT).show();
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "support");
                 startActivity(intent);

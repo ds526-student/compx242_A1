@@ -15,4 +15,6 @@
 
     <string name="support_image_description">A person wearing a headset with a microphone for support</string>
     <string name="support_text">Support</string>
+
+    <string name="detail_image_description">An image depicting the page for the corresponding button</string>
 </resources>
