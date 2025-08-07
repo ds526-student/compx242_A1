@@ -7,10 +7,13 @@
     android:layout_height="match_parent"
     tools:context=".DetailActivity">
 
+    <!-- portrait layout for content page -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent">
 
+
+        <!-- header image displayed inn the top half of the screen -->
         <ImageView
             android:id="@+id/headerImage"
             android:layout_width="0dp"
@@ -24,6 +27,7 @@
             app:layout_constraintTop_toTopOf="parent"
             app:srcCompat="@drawable/img_main_banner" />
 
+        <!-- image representing the content type -->
         <ImageView
             android:id="@+id/imageView_heading"
             android:contentDescription="@string/detail_image_description"
@@ -36,6 +40,7 @@
             app:layout_constraintBottom_toBottomOf="@id/headerImage"
             app:layout_constraintEnd_toStartOf="@id/textView_heading"/>
 
+        <!-- text representing the content type -->
         <TextView
             android:id="@+id/textView_heading"
             android:layout_width="0dp"
@@ -48,6 +53,7 @@
             android:textColor="@color/white"
             android:textSize="40sp"/>
 
+        <!-- provides the user the ability to scroll -->
         <ScrollView
             android:layout_width="0dp"
             android:layout_height="0dp"
@@ -56,11 +62,13 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintBottom_toBottomOf="parent">
 
+            <!-- vertical layout to stack the title and content -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical">
 
+                <!-- title for content -->
                 <TextView
                     android:id="@+id/textView_title"
                     android:layout_width="match_parent"
@@ -68,6 +76,7 @@
                     android:layout_weight="1"
                     android:gravity="center" />
 
+                <!-- content -->
                 <TextView
                     android:id="@+id/textView_content"
                     android:layout_width="match_parent"

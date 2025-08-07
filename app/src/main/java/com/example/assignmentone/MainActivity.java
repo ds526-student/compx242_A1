@@ -14,6 +14,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
+    // declare variables
     ImageButton btnFacilities;
     ImageButton btnEvents;
     ImageButton btnClubs;
@@ -30,41 +31,50 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
+        // assign button ids to variables
         btnFacilities = findViewById(R.id.imageButton_facilities);
         btnEvents = findViewById(R.id.imageButton_events);
         btnClubs = findViewById(R.id.imageButton_clubs);
         btnSupport = findViewById(R.id.imageButton_support);
 
+        // listens for facilities button click
         btnFacilities.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
+                // on click create an intent to the detail activity -> pass the content type
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "facilities");
                 startActivity(intent);
             }
         });
 
+        // listens for events button click
         btnEvents.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
+                // on click create an intent to the detail activity -> pass the content type
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "events");
                 startActivity(intent);
             }
         });
 
+        // listens for clubs button click
         btnClubs.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
+                // on click create an intent to the detail activity -> pass the content type
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "clubs");
                 startActivity(intent);
             }
         });
 
+        // listens for support button click
         btnSupport.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
+                // on click create an intent to the detail activity -> pass the content type
                 Intent intent = new Intent(MainActivity.this, DetailActivity.class);
                 intent.putExtra("content_type", "support");
                 startActivity(intent);
